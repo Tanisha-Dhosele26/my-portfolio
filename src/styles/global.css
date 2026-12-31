@@ -1,0 +1,231 @@
+
+@import "tailwindcss";
+
+/* ==============================
+   1. CSS RESET
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  min-width: 320px;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+img,
+picture,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+
+/* ==============================
+   2. GLOBAL LAYOUT
+================================ */
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  width: 100%;
+  flex: 1;
+}
+
+.container {
+  width: min(
+    calc(100% - 32px),
+    var(--container-width)
+  );
+  margin-inline: auto;
+}
+
+section {
+  width: 100%;
+  padding-block: 64px;
+}
+
+
+/* ==============================
+   3. TYPOGRAPHY
+================================ */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h3 {
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+}
+
+p {
+  color: var(--color-text-secondary);
+}
+
+small {
+  font-size: 0.875rem;
+}
+
+
+/* ==============================
+   4. SELECTION & SCROLLBAR
+================================ */
+
+::selection {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+
+/* ==============================
+   5. ACCESSIBILITY
+================================ */
+
+:focus-visible {
+  outline: 2px solid var(--color-secondary);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* ==============================
+   6. TABLET RESPONSIVENESS
+================================ */
+
+@media (min-width: 768px) {
+  .container {
+    width: min(
+      calc(100% - 64px),
+      var(--container-width)
+    );
+  }
+
+  section {
+    padding-block: 80px;
+  }
+}
+
+
+/* ==============================
+   7. LAPTOP & DESKTOP
+================================ */
+
+@media (min-width: 1024px) {
+  .container {
+    width: min(
+      calc(100% - 80px),
+      var(--container-width)
+    );
+  }
+
+  section {
+    padding-block: var(--section-padding);
+  }
+}
+
+
+/* ==============================
+   8. SMALL MOBILE SCREENS
+================================ */
+
+@media (max-width: 480px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  section {
+    padding-block: 64px;
+  }
+
+  h1 {
+    font-size: clamp(2.2rem, 11vw, 3rem);
+  }
+}
+

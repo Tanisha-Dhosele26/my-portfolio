@@ -1,0 +1,51 @@
+:root {
+  /* Background colors */
+  --color-bg-primary: #080b14;
+  --color-bg-secondary: #0e1422;
+  --color-bg-card: #121a2b;
+
+  /* Accent colors */
+  --color-primary: #6366f1;
+  --color-secondary: #38bdf8;
+
+  /* Text colors */
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-text-muted: #64748b;
+
+  /* Border colors */
+  --color-border: #253047;
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(
+    135deg,
+    #6366f1,
+    #38bdf8
+  );
+
+  /* Typography */
+  --font-primary: 'Inter', sans-serif;
+
+  /* Spacing */
+  --section-padding: 100px;
+  --container-width: 1200px;
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+
+  /* Responsive layout */
+--container-padding-mobile: 16px;
+--container-padding-tablet: 32px;
+--container-padding-desktop: 40px;
+
+--section-padding-mobile: 64px;
+--section-padding-tablet: 80px;
+--section-padding-desktop: 100px;
+
+}
